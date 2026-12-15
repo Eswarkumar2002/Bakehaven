@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BakeHaven | Fresh Bakes. Happy Moments.</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"> 
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="home.html" class="logo">
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+                <div class="logo-text">
+                    <h2>BakeHaven</h2>
+                    <p>Fresh Bakes. Happy Moments.</p>
+                </div>
+            </a>
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-controls="navbar"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                <i class="bi bi-list"></i>
+            </button>
+            <ul class="nav-links" id="navbar">
+                <li class="home-dropdown">
+                    <details class="home-options">
+                        <summary>
+                            Home
+                            <i class="bi bi-chevron-down"
+                                aria-hidden="true"></i>
+                        </summary>
+                        <ul class="home-submenu">
+                            <li>
+                                <a href="home.html"
+                                    class="active"
+                                    aria-current="page">
+                                    Home 1
+                                </a>
+                            </li>
+                            <li>
+                                <a href="index.html">
+                                    Home 2
+                                </a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="product.html">Products</a>
+                </li>
+
+                <li>
+                    <a href="blog.html">Blog</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+            <div class="nav-actions">
+                <button class="toggle-btn"
+                    id="themeToggle"
+                    aria-label="Toggle theme">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+                <button class="toggle-btn"
+                    id="rtlToggle"
+                    aria-label="Toggle layout direction">
+                    <i class="bi bi-arrow-left-right"></i>
+                </button>
+                <a href="order.html" class="nav-btn">
+                    Order Now
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h4 class="hero-label">
+                    BAKED WITH LOVE
+                </h4>
+                <h1>
+                    Freshly Baked Happiness
+                    <span>Every Day</span>
+                </h1>
+                <p>
+                    Discover delicious breads, delightful pastries, and
+                    beautiful cakes crafted fresh every day at BakeHaven.
+                    Every bite brings warmth, happiness, and sweetness.
+
+                </p>
+                <div class="hero-buttons">
+                    <a href="product.html" class="btn-primary">
+                        Explore Our Products
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <a href="contact.html" class="btn-secondary">
+                        Visit Our Bakery
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/home 1.jpg"
+                    alt="Freshly baked breads and pastries">
+
+            </div>
+        </section>
+        <section class="about-section">
+            <div class="about-image">
+                <img src="images/home 2.jpg"
+                    alt="Fresh bakery items">
+
+            </div>
+            <div class="about-content">
+                <h4>OUR STORY</h4>
+                <h2>
+                    Made with Love,
+                    <span>Baked with Passion</span>
+
+                </h2>
+                <p>
+                    Welcome to BakeHaven, where every creation is made
+                    with quality ingredients, passion, and care.
+                    From freshly baked breads to delicious cakes,
+                    we make every moment special.
+
+                </p>
+                <a href="about.html" class="btn-primary">
+                    Discover Our Story
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+        <section class="products-section">
+            <div class="section-heading">
+                <h4>OUR SPECIALITIES</h4>
+                <h2>Explore Our Delicious Products</h2>
+                <p>
+                    Freshly prepared treats to make your day sweeter.
+                </p>
+            </div>
+            <div class="product-container">
+                <div class="product-card">
+                    <img src="images/home 5.jpg"
+                        alt="Freshly baked bread">
+                    <div class="product-info">
+                        <h3>Fresh Breads</h3>
+                        <p>
+                            Soft, fresh, and delicious breads
+                            baked every day.
+                        </p>
+                        <a href="product.html#bread">
+                            Explore More
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="images/home 3.jpg"
+                        alt="Delicious pastries">
+                    <div class="product-info">
+                        <h3>Delicious Pastries</h3>
+                        <p>
+                            Enjoy delightful pastries with
+                            rich and creamy flavours
+                        </p>
+                        <a href="product.html#pastries">
+                            Explore More
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="images/home 4.jpg"
+                        alt="Celebration cake">
+                    <div class="product-info">
+                        <h3>Celebration Cakes</h3>
+                        <p>
+                            Make every celebration memorable
+                            with our special cakes.
+                        </p>
+                        <a href="product.html#cakes">
+                            Explore More
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="section-button">
+                <a href="product.html" class="btn-primary">
+                    View All Products
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+        <section class="features-section">
+            <div class="section-heading">
+                <h4>WHY BAKEHAVEN</h4>
+                <h2>What Makes Us Special?</h2>
+                <p>
+                    We bring quality, freshness, and happiness
+                    to every bakery creation.
+
+                </p>
+            </div>
+            <div class="features-container">
+                <div class="feature-card">
+                    <i class="bi bi-basket2"></i>
+                    <h3>Fresh Ingredients</h3>
+                    <p>
+                        We use quality ingredients to create
+                        delicious bakery products.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="bi bi-heart"></i>
+                    <h3>Made with Love</h3>
+                    <p>
+                        Every product is prepared with passion
+                        and attention to detail.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="bi bi-clock"></i>
+                    <h3>Fresh Every Day</h3>
+                    <p>
+                        Enjoy freshly baked goodness
+                        prepared daily for you.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <i class="bi bi-award"></i>
+                    <h3>Quality &amp; Taste</h3>
+                    <p>
+                        We focus on great taste and quality
+                        in everything we bake.
+
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="testimonials-section">
+            <div class="section-heading">
+                <h4>HAPPY CUSTOMERS</h4>
+                <h2>What Our Customers Say</h2>
+                <p>
+                    Your happiness and satisfaction make
+                    every bake worthwhile.
+
+                </p>
+            </div>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>
+                        "The cakes are absolutely delicious.
+                        Fresh, soft, and beautifully prepared.
+                        Highly recommended!"
+
+                    </p>
+                    <h3>Priya Sharma</h3>
+                    <span>Happy Customer</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+
+                    </div>
+                    <p>
+                        "I love their fresh breads and pastries.
+                        Everything tastes amazing and the
+                        quality is excellent."
+
+                    </p>
+                    <h3>Rahul Kumar</h3>
+                    <span>Happy Customer</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>
+                        "A wonderful bakery with delicious
+                        products and friendly service.
+                        Definitely visiting again!"
+
+                    </p>
+                    <h3>Ananya Reddy</h3>
+                    <span>Happy Customer</span>
+                </div>
+            </div>
+        </section>
+        <section class="offer-section">
+            <div class="offer-content">
+                <h4>A LITTLE EXTRA HAPPINESS</h4>
+                <h2>
+                    Make Every Moment
+                    <span>Extra Sweet!</span>
+                </h2>
+                <p>
+                    From birthdays to special celebrations,
+                    order your favourite cakes and bakery treats
+                    from BakeHaven.
+                </p>
+                <a href="order.html" class="btn-primary">
+                    Order Your Favourite Treats
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer>
+    <div class="footer-content">
+        <div class="footer-about">
+            <a href="home.html" class="footer-logo">
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+                <div class="footer-logo-text">
+                    <h2>BakeHaven</h2>
+                    <p class="tagline">Fresh Bakes. Happy Moments.</p>
+                </div>
+            </a>
+            <p class="footer-description">
+                Freshly baked happiness made with love,
+                quality ingredients and passion for every
+                delicious moment.
+            </p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+                <a href="#" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Our Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+            <h3>Our Products</h3>
+            <a href="product.html#cakes">Cakes</a>
+            <a href="product.html#pastries">Pastries</a>
+            <a href="product.html">Cookies</a>
+            <a href="product.html#bread">Breads</a>
+            <a href="product.html#pastries">Cupcakes</a>
+        </div>
+        <div class="footer-col">
+            <h3>Contact Us</h3>
+            <ul class="contact-info">
+                <li>
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Your Bakery Address</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>+91 9xxxxxxxxx</span>
+                </li>
+                <li>
+                    <i class="bi bi-envelope-fill"></i>
+                    <span>hello@bakehaven.com</span>
+                </li>
+                <li>
+                    <i class="bi bi-clock-fill"></i>
+                    <span>Mon - Sun: 9 AM - 9 PM</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>
+            © <span id="year"></span> BakeHaven.
+            All Rights Reserved.
+        </p>
+        <p>Fresh Bakes. Happy Moments.</p>
+    </div>
+</footer>
+    <script src="bakehaven.js"></script>
+</body>
+</html>

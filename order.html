@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now | BakeHaven</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="order.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="home.html" class="logo">
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+                <div class="logo-text">
+                    <h2>BakeHaven</h2>
+                    <p>Fresh Bakes. Happy Moments.</p>
+                </div>
+            </a>
+            <ul class="nav-links" id="navbar">
+                <!-- HOME DROPDOWN -->
+
+<li class="home-dropdown">
+
+    <details class="home-options">
+
+        <summary>
+            Home
+            <i class="bi bi-chevron-down"
+                aria-hidden="true"></i>
+        </summary>
+
+        <ul class="home-submenu">
+
+            <li>
+                <a href="home.html">Home 1</a>
+            </li>
+
+            <li>
+                <a href="index.html">Home 2</a>
+            </li>
+
+        </ul>
+
+    </details>
+
+</li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="toggle-btn" id="themeToggle"
+                    aria-label="Toggle dark and light theme">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+                <button class="toggle-btn" id="rtlToggle"
+                    aria-label="Toggle layout direction">
+                    <i class="bi bi-arrow-left-right"></i>
+                </button>
+                <a href="order.html" class="nav-btn"
+                    aria-current="page">
+                    Order Now
+                </a>
+            </div>
+            <button class="menu-toggle" id="menuToggle"
+                aria-controls="navbar"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false">
+                <i class="bi bi-list"></i>
+            </button>
+        </nav>
+    </header>
+    <main>
+        <section class="order-hero">
+            <div class="container order-hero-grid">
+                <div class="order-hero-text">
+                    <span class="order-tag">
+                        FRESHLY MADE FOR YOU
+                    </span>
+
+                    <h1>
+                        Sweet Moments,
+                        <span>Made to Order.</span>
+                    </h1>
+                    <p>
+                        From freshly baked everyday favourites to
+                        beautifully customised celebration cakes,
+                        let us make your special moments sweeter.
+                    </p>
+                    <div class="order-buttons">
+                        <a href="#order-request" class="btn btn-primary">
+                            Place Your Order
+                        </a>
+                        <a href="product.html" class="btn btn-outline">
+                            Explore Products
+                        </a>
+                    </div>
+                </div>
+                <div class="order-hero-image">
+                    <img src="images/product 5.jpg"
+                        alt="Delicious celebration cake">
+                </div>
+            </div>
+        </section>
+        <section class="order-section">
+            <div class="container">
+                <div class="order-heading">
+                    <span class="order-tag">YOUR CHOICE</span>
+                    <h2>What Would You Like to Order?</h2>
+                    <p>
+                        Choose your favourite bakery treats or
+                        create something unique for your celebration.
+                    </p>
+                </div>
+                <div class="order-option-grid">
+
+                    <article class="order-option-card">
+
+                        <img src="images/product 2.jpg"
+                            alt="Freshly baked bread">
+
+                        <div class="order-option-content">
+
+                            <h3>Regular Bakery Orders</h3>
+
+                            <p>
+                                Enjoy our freshly baked breads,
+                                pastries, brownies and cakes.
+                            </p>
+
+                            <button type="button"
+                                class="btn btn-primary"
+                                data-order-type="regular">
+                                Order Bakery Products
+                            </button>
+
+                        </div>
+
+                    </article>
+                    <article class="order-option-card">
+                        <img src="images/product 6.jpg"
+                            alt="Celebration cake">
+                        <div class="order-option-content">
+                            <h3>Custom Cake Orders</h3>
+                            <p>
+                                Personalise your cake with your
+                                favourite flavour, design and message.
+                            </p>
+                            <button type="button"
+                                class="btn btn-primary"
+                                data-order-type="custom">
+                                Customise Your Cake
+                            </button>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section class="order-section order-alternate">
+            <div class="container">
+                <div class="order-heading">
+                    <span class="order-tag">
+                        CELEBRATE WITH US
+                    </span>
+                    <h2>Cakes for Every Occasion</h2>
+                    <p>
+                        Make every special occasion memorable
+                        with a personalised cake.
+                    </p>
+                </div>
+                <div class="occasion-grid">
+                    <div class="occasion-card">
+                        <i class="bi bi-cake2"></i>
+                        <h3>Birthday Cakes</h3>
+                        <p>
+                            Make birthdays extra special
+                            with delicious custom cakes.
+                        </p>
+
+                    </div>
+                    <div class="occasion-card">
+                        <i class="bi bi-heart-fill"></i>
+                        <h3>Wedding Cakes</h3>
+                        <p>
+                            Elegant cakes for your
+                            beautiful new beginnings.
+                        </p>
+                    </div>
+
+                    <div class="occasion-card">
+                        <i class="bi bi-balloon-heart-fill"></i>
+                        <h3>Anniversary Cakes</h3>
+                        <p>
+                            Celebrate love and togetherness
+                            with something sweet.
+                        </p>
+                    </div>
+                    <div class="occasion-card">
+                        <i class="bi bi-gift-fill"></i>
+                        <h3>Special Events</h3>
+                        <p>
+                            Creative cakes for parties,
+                            surprises and celebrations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="order-section">
+            <div class="container">
+                <div class="order-heading">
+                    <span class="order-tag">
+                        SIMPLE AND EASY
+                    </span>
+                    <h2>How to Place Your Order</h2>
+                    <p>
+                        Your favourite bakery treats
+                        are just a few steps away.
+                    </p>
+                </div>
+
+                <div class="order-process-grid">
+                    <div class="order-process-card">
+                        <span class="step-number">01</span>
+                        <i class="bi bi-basket-fill"></i>
+                        <h3>Choose Your Product</h3>
+                        <p>
+                            Select your favourite bakery
+                            item or custom cake.
+                        </p>
+                    </div>
+                    <div class="order-process-card">
+                        <span class="step-number">02</span>
+                        <i class="bi bi-pencil-square"></i>
+                        <h3>Fill Order Details</h3>
+                        <p>
+                            Enter your preferences and
+                            required pickup date.
+                        </p>
+
+                    </div>
+
+                    <div class="order-process-card">
+
+                        <span class="step-number">03</span>
+
+                        <i class="bi bi-clipboard-check"></i>
+
+                        <h3>Submit Your Request</h3>
+
+                        <p>
+                            Review your details and
+                            submit your order request.
+                        </p>
+
+                    </div>
+
+                    <div class="order-process-card">
+
+                        <span class="step-number">04</span>
+
+                        <i class="bi bi-box-heart-fill"></i>
+
+                        <h3>Collect Your Order</h3>
+
+                        <p>
+                            Once confirmed, collect your
+                            freshly prepared order.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="order-section order-alternate"
+            id="order-request">
+            <div class="container">
+                <div class="order-heading">
+                    <span class="order-tag">
+                        MADE ESPECIALLY FOR YOU
+                    </span>
+                    <h2>Place Your Order Request</h2>
+                    <p>
+                        Fill in your details and tell us
+                        what you would like to order.
+                    </p>
+                </div>
+                <div class="order-form-wrapper">
+                    <form id="orderForm">
+                        <h3>Personal Information</h3>
+                        <div class="order-form-grid">
+                            <div class="order-field">
+                                <label for="customerName">
+                                    Full Name
+                                </label>
+                                <input type="text"
+                                    id="customerName"
+                                    name="customerName"
+                                    autocomplete="name"
+                                    placeholder="Enter your full name"
+                                    required>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="customerPhone">
+                                    Phone Number
+                                </label>
+
+                                <input type="tel"
+                                    id="customerPhone"
+                                    name="customerPhone"
+                                    inputmode="numeric"
+                                    autocomplete="tel"
+                                    placeholder="Enter phone number"
+                                    pattern="[0-9]{10}"
+                                    maxlength="10"
+                                    required>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="customerEmail">
+                                    Email Address
+                                </label>
+
+                                <input type="email"
+                                    id="customerEmail"
+                                    name="customerEmail"
+                                    autocomplete="email"
+                                    placeholder="Enter email address"
+                                    required>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="pickupDate">
+                                    Pickup Date
+                                </label>
+
+                                <input type="date"
+                                    id="pickupDate"
+                                    name="pickupDate"
+                                    required>
+                            </div>
+                        </div>
+                        <h3>Order Information</h3>
+                        <div class="order-field">
+
+                            <label for="orderType">
+                                Select Order Type
+                            </label>
+                            <select id="orderType"
+                                name="orderType" required>
+
+                                <option value="regular">
+                                    Regular Bakery Order
+                                </option>
+
+                                <option value="custom">
+                                    Custom Cake Order
+                                </option>
+                            </select>
+                        </div>
+                        <div id="regularFields"
+                            class="order-form-grid">
+                            <div class="order-field">
+                                <label for="productName">
+                                    Select Product
+                                </label>
+                                <select id="productName"
+                                    name="productName" required>
+                                    <option value="">Choose a product</option>
+                                    <optgroup label="Fresh Breads">
+                                        <option value="Country Loaf">Country Loaf</option>
+                                        <option value="Soft Dinner Rolls">Soft Dinner Rolls</option>
+                                        <option value="Garlic Bread">Garlic Bread</option>
+                                        <option value="Multigrain Bread">Multigrain Bread</option>
+                                    </optgroup>
+                                    <optgroup label="Celebration Cakes">
+                                        <option value="Chocolate Truffle">Chocolate Truffle</option>
+                                        <option value="Vanilla Cream">Vanilla Cream</option>
+                                        <option value="Red Velvet">Red Velvet</option>
+                                        <option value="Black Forest Cake">Black Forest Cake</option>
+                                    </optgroup>
+                                    <optgroup label="Pastries &amp; Desserts">
+                                        <option value="Fruit Danish">Fruit Danish</option>
+                                        <option value="Chocolate Brownie">Chocolate Brownie</option>
+                                        <option value="Cupcake">Cupcake</option>
+                                        <option value="Butter Croissant">Butter Croissant</option>
+                                    </optgroup>
+                                </select>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="productQuantity">
+                                    Quantity
+                                </label>
+
+                                <input type="number"
+                                    id="productQuantity"
+                                    name="productQuantity"
+                                    min="1"
+                                    max="100"
+                                    value="1"
+                                    required>
+                            </div>
+                        </div>
+                        <div id="customFields"
+                            class="order-form-grid" hidden>
+
+                            <div class="order-field">
+
+                                <label for="occasion">
+                                    Occasion
+                                </label>
+
+                                <select id="occasion"
+                                    name="occasion" required>
+
+                                    <option value="">
+                                        Select occasion
+                                    </option>
+
+                                    <option>Birthday</option>
+                                    <option>Wedding</option>
+                                    <option>Anniversary</option>
+                                    <option>Baby Shower</option>
+                                    <option>Other</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="cakeFlavour">
+                                    Cake Flavour
+                                </label>
+
+                                <select id="cakeFlavour"
+                                    name="cakeFlavour" required>
+
+                                    <option value="">
+                                        Select flavour
+                                    </option>
+
+                                    <option>Chocolate</option>
+                                    <option>Vanilla</option>
+                                    <option>Red Velvet</option>
+                                    <option>Butterscotch</option>
+                                    <option>Black Forest</option>
+                                    <option>Strawberry</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="cakeWeight">
+                                    Cake Weight
+                                </label>
+
+                                <select id="cakeWeight"
+                                    name="cakeWeight" required>
+
+                                    <option value="">
+                                        Select weight
+                                    </option>
+
+                                    <option>0.5 kg</option>
+                                    <option>1 kg</option>
+                                    <option>1.5 kg</option>
+                                    <option>2 kg</option>
+                                    <option>3 kg</option>
+                                    <option>5 kg</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="order-field">
+
+                                <label for="cakeType">
+                                    Cake Type
+                                </label>
+
+                                <select id="cakeType"
+                                    name="cakeType" required>
+
+                                    <option value="">
+                                        Select cake type
+                                    </option>
+
+                                    <option>Eggless</option>
+                                    <option>With Egg</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="order-field order-full-width">
+
+                                <label for="cakeMessage">
+                                    Message on Cake
+                                </label>
+
+                                <input type="text"
+                                    id="cakeMessage"
+                                    name="cakeMessage"
+                                    maxlength="80"
+                                    placeholder="Eg: Happy Birthday">
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="order-field">
+
+                            <label for="specialInstructions">
+                                Special Instructions
+                            </label>
+
+                            <textarea id="specialInstructions"
+                                name="specialInstructions"
+                                rows="5"
+                                placeholder="Tell us about your preferred design or other requirements..."></textarea>
+
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-primary order-submit">
+
+                            <i class="bi bi-check-circle"></i>
+                            Submit Order Request
+
+                        </button>
+
+                        <p class="order-note">
+                            order confirmation.
+                        </p>
+
+                        <p id="orderMessage"
+                            class="order-message"
+                            role="status"
+                            aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+        <section class="order-section">
+            <div class="container">
+                <div class="order-heading">
+
+                    <span class="order-tag">
+                        WE ARE HERE TO HELP
+                    </span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>
+                        Find answers to common questions
+                        about placing bakery orders.
+                    </p>
+                </div>
+                <div class="order-faq">
+                    <details class="order-faq-item">
+
+                        <summary>
+                            How can I place an order?
+                        </summary>
+
+                        <p>
+                            Select your order type and complete
+                            the order request form above.
+                        </p>
+                    </details>
+
+                    <details class="order-faq-item">
+
+                        <summary>
+                            Can I customise my cake design?
+                        </summary>
+
+                        <p>
+                            Yes, you can choose your preferred
+                            flavour, weight, cake message and design.
+                        </p>
+
+                    </details>
+
+                    <details class="order-faq-item">
+
+                        <summary>
+                            Do you offer eggless cakes?
+                        </summary>
+
+                        <p>
+                            You can select the eggless option
+                            in the custom cake order form.
+                        </p>
+                    </details>
+                    <details class="order-faq-item">
+
+                        <summary>
+                            How much does a custom cake cost?
+                        </summary>
+
+                        <p>
+                            The price depends on the flavour,
+                            weight and design of the cake.
+                            Contact us for a price confirmation.
+                        </p>
+
+                    </details>
+
+                    <details class="order-faq-item">
+
+                        <summary>
+                            How can I collect my order?
+                        </summary>
+
+                        <p>
+                            Select your preferred pickup date
+                            and contact the bakery to confirm
+                            availability before visiting.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+    <div class="footer-content">
+        <div class="footer-about">
+            <a href="home.html" class="footer-logo">
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+                <div class="footer-logo-text">
+                    <h2>BakeHaven</h2>
+                    <p class="tagline">Fresh Bakes. Happy Moments.</p>
+                </div>
+            </a>
+            <p class="footer-description">
+                Freshly baked happiness made with love,
+                quality ingredients and passion for every
+                delicious moment.
+            </p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Our Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+            <h3>Our Products</h3>
+            <a href="product.html#cakes">Cakes</a>
+            <a href="product.html#pastries">Pastries</a>
+            <a href="product.html">Cookies</a>
+            <a href="product.html#bread">Breads</a>
+            <a href="product.html#pastries">Cupcakes</a>
+
+        </div>
+        <div class="footer-col">
+            <h3>Contact Us</h3>
+            <ul class="contact-info">
+                <li>
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Your Bakery Address</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>+91 9xxxxxxxxx</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-envelope-fill"></i>
+                    <span>hello@bakehaven.com</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-clock-fill"></i>
+                    <span>Mon - Sun: 9 AM - 9 PM</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>
+            © <span id="year"></span> BakeHaven.
+            All Rights Reserved.
+        </p>
+        <p>Fresh Bakes. Happy Moments.</p>
+    </div>
+</footer>
+    <script src="bakehaven.js"></script>
+</body>
+</html>

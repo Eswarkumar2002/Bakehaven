@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | BakeHaven</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+
+                <div class="logo-text">
+                    <h2>BakeHaven</h2>
+                    <p>Fresh Bakes. Happy Moments.</p>
+                </div>
+
+            </a>
+
+            <ul class="nav-links" id="navbar">
+                <!-- HOME DROPDOWN -->
+
+<li class="home-dropdown">
+
+    <details class="home-options">
+
+        <summary>
+            Home
+            <i class="bi bi-chevron-down"
+                aria-hidden="true"></i>
+        </summary>
+
+        <ul class="home-submenu">
+
+            <li>
+                <a href="home.html">Home 1</a>
+            </li>
+
+            <li>
+                <a href="index.html">Home 2</a>
+            </li>
+
+        </ul>
+
+    </details>
+
+</li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html" class="active" aria-current="page">Products</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="toggle-btn" id="themeToggle"
+                    aria-label="Toggle dark and light theme">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+
+                <button class="toggle-btn" id="rtlToggle"
+                    aria-label="Toggle layout direction">
+                    <i class="bi bi-arrow-left-right"></i>
+                </button>
+
+                <a href="order.html" class="nav-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false">
+
+                <i class="bi bi-list"></i>
+
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= SECTION 1: HERO ================= -->
+
+        <section class="hero">
+
+            <div class="container hero-grid">
+
+                <div>
+
+                    <span class="eyebrow">
+                        Fresh from our ovens
+                    </span>
+
+                    <h1>
+                        Find your new
+                        <span>favorite treat</span>
+                    </h1>
+
+                    <p>
+                        From everyday breads to celebration cakes,
+                        explore bakery classics prepared with a little extra love.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a class="btn btn-primary" href="#bread">
+                            Explore Products
+                        </a>
+
+                        <a class="btn btn-outline" href="contact.html">
+                            Contact Us
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <img class="hero-image"
+                    src="images/product 1.jpg"
+                    alt="BakeHaven bakery">
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SECTION 2: FRESH BREADS ================= -->
+
+        <section id="bread" class="section container">
+
+            <div class="section-head">
+
+                <span class="eyebrow">Everyday essentials</span>
+
+                <h2>Fresh Breads</h2>
+
+                <p>
+                    Comforting loaves and rolls for breakfast,
+                    lunch, and everything between.
+                </p>
+
+            </div>
+
+            <div class="cards">
+
+                <!-- Product 1 -->
+
+                <article class="card">
+
+                    <img src="images/product 2.jpg"
+                        alt="Country Loaf">
+
+                    <div class="card-body">
+
+                        <h3>Country Loaf</h3>
+
+                        <p>A rustic crust and tender crumb.</p>
+
+                        <p class="price">From ₹99</p>
+
+                        <a href="order.html?product=Country%20Loaf#order-request"
+                            class="btn btn-primary product-order-btn">
+
+                            Order Now
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 3 -->
+
+                <article class="card">
+
+                    <img src="images/product 4.jpg"
+                        alt="Soft Dinner Rolls">
+
+                    <div class="card-body">
+
+                        <h3>Soft Dinner Rolls</h3>
+
+                        <p>A soft, versatile bakery favorite.</p>
+
+                        <p class="price">From ₹69</p>
+
+                        <a href="order.html?product=Soft%20Dinner%20Rolls#order-request"
+                            class="btn btn-primary product-order-btn">
+
+                            Order Now
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="card">
+                    <img src="images/product 11.jpg" alt="Garlic Bread" loading="lazy"
+                        onerror="this.onerror=null; this.src='images/product 2.jpg'">
+                    <div class="card-body">
+                        <h3>Garlic Bread</h3>
+                        <p>Golden bread with garlic and herbs.</p>
+                        <p class="price">From ₹129</p>
+                        <a href="order.html?product=Garlic%20Bread#order-request"
+                            class="btn btn-primary product-order-btn">
+                            Order Now <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/product 14.jpg" alt="Multigrain Bread" loading="lazy"
+                        onerror="this.onerror=null; this.src='images/product 2.jpg'">
+                    <div class="card-body">
+                        <h3>Multigrain Bread</h3>
+                        <p>A hearty loaf with a blend of grains.</p>
+                        <p class="price">From ₹149</p>
+                        <a href="order.html?product=Multigrain%20Bread#order-request"
+                            class="btn btn-primary product-order-btn">
+                            Order Now <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SECTION 3: CELEBRATION CAKES ================= -->
+
+        <section id="cakes" class="section"
+            style="background: var(--surface)">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <span class="eyebrow">
+                        For every celebration
+                    </span>
+
+                    <h2>Celebration Cakes</h2>
+
+                </div>
+
+                <div class="cards">
+
+                    <!-- Product 4 -->
+
+                    <article class="card">
+
+                        <img src="images/product 5.jpg"
+                            alt="Chocolate Truffle">
+
+                        <div class="card-body">
+
+                            <h3>Chocolate Truffle</h3>
+
+                            <p>Rich chocolate flavor for chocolate lovers.</p>
+
+                            <p class="price">From ₹599</p>
+
+                            <a href="order.html?product=Chocolate%20Truffle#order-request"
+                                class="btn btn-primary product-order-btn">
+
+                                Order Now
+                                <i class="bi bi-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 5 -->
+
+                    <article class="card">
+
+                        <img src="images/product 6.jpg"
+                            alt="Vanilla Cream">
+
+                        <div class="card-body">
+
+                            <h3>Vanilla Cream</h3>
+
+                            <p>A timeless, light celebration classic.</p>
+
+                            <p class="price">From ₹499</p>
+
+                            <a href="order.html?product=Vanilla%20Cream#order-request"
+                                class="btn btn-primary product-order-btn">
+
+                                Order Now
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="card">
+
+                        <img src="images/product 7.jpg"
+                            alt="Red Velvet">
+
+                        <div class="card-body">
+
+                            <h3>Red Velvet</h3>
+
+                            <p>A striking cake with a creamy finish.</p>
+
+                            <p class="price">From ₹699</p>
+
+                            <a href="order.html?product=Red%20Velvet#order-request"
+                                class="btn btn-primary product-order-btn">
+
+                                Order Now
+                                <i class="bi bi-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                <article class="card">
+                    <img src="images/product 13.jpg" alt="Black Forest Cake" loading="lazy"
+                        onerror="this.onerror=null; this.src='images/product 5.jpg'">
+                    <div class="card-body">
+                        <h3>Black Forest Cake</h3>
+                        <p>Chocolate sponge with cream and cherries.</p>
+                        <p class="price">From ₹549</p>
+                        <a href="order.html?product=Black%20Forest%20Cake#order-request"
+                            class="btn btn-primary product-order-btn">
+                            Order Now <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SECTION 4: PASTRIES & DESSERTS ================= -->
+
+        <section id="pastries" class="section container">
+
+            <div class="section-head">
+
+                <span class="eyebrow">Little indulgences</span>
+
+                <h2>Pastries &amp; Desserts</h2>
+
+            </div>
+
+            <div class="cards">
+
+                <!-- Product 7 -->
+
+                <article class="card">
+
+                    <img src="images/product 8.jpg"
+                        alt="Fruit Danish">
+
+                    <div class="card-body">
+
+                        <h3>Fruit Danish</h3>
+
+                        <p>A delicate pastry with a fruity touch.</p>
+
+                        <p class="price">From ₹109</p>
+
+                        <a href="order.html?product=Fruit%20Danish#order-request"
+                            class="btn btn-primary product-order-btn">
+
+                            Order Now
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+
+                    <img src="images/product 9.jpg"
+                        alt="Chocolate Brownie">
+                    <div class="card-body">
+                        <h3>Chocolate Brownie</h3>
+                        <p>A dense, cocoa-rich treat.</p>
+                        <p class="price">From ₹199</p>
+                        <a href="order.html?product=Chocolate%20Brownie#order-request"
+                            class="btn btn-primary product-order-btn">
+
+                            Order Now
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/product 10.jpg"
+                        alt="Cupcake">
+                    <div class="card-body">
+                        <h3>Cupcake</h3>
+                        <p>A cheerful single-serve sweet.</p>
+                        <p class="price">From ₹99</p>
+                        <a href="order.html?product=Cupcake#order-request"
+                            class="btn btn-primary product-order-btn">
+                            Order Now
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/product 12.jpg"
+                        alt="Butter Croissant">
+                    <div class="card-body">
+                        <h3>Butter Croissant</h3>
+                        <p>Flaky layers with a buttery finish.</p>
+                        <p class="price">From ₹89</p>
+                        <a href="order.html?product=Butter%20Croissant#order-request"
+                            class="btn btn-primary product-order-btn">
+                            Order Now
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section"
+            style="background: var(--hero)">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Share the joy</span>
+                    <h2>Bakery Combos</h2>
+                    <p>
+                        Pair your favorites for family gatherings,
+                        office treats, or a cozy weekend.
+                    </p>
+                </div>
+                <div class="offer">
+                    <div>
+                        <h2>Mix, match, and make it a treat</h2>
+                        <p>
+                            Ask our team about current combo selections
+                            and seasonal availability.
+                        </p>
+                    </div>
+                    <a class="btn" href="contact.html">
+                        Ask About Combos
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section id="custom" class="section container">
+            <div class="split">
+                <img src="images/product 13.jpg"
+                    alt="Custom cake">
+                <div>
+                    <span class="eyebrow">
+                        Made for your moment
+                    </span>
+                    <h2>Custom Cake Orders</h2>
+                    <p>
+                        Planning a birthday, anniversary, or special gathering?
+                        Share your preferred flavor, size, theme, and date
+                        with us. We'll discuss the possibilities and availability.
+                    </p>
+                    <a class="btn btn-primary"
+                        href="order.html?type=custom#order-request">
+                        Request a Custom Order
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="section-head">
+                <span class="eyebrow">Need help choosing?</span>
+                <h2>Let's Find the Perfect Bake</h2>
+                <p>
+                    Our team can help with product details,
+                    availability, and custom requests.
+                </p>
+                <a class="btn btn-outline" href="contact.html">
+                    Contact BakeHaven
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer>
+    <div class="footer-content">
+        <div class="footer-about">
+            <a href="home.html" class="footer-logo">
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+                <div class="footer-logo-text">
+                    <h2>BakeHaven</h2>
+                    <p class="tagline">Fresh Bakes. Happy Moments.</p>
+                </div>
+            </a>
+            <p class="footer-description">
+                Freshly baked happiness made with love,
+                quality ingredients and passion for every
+                delicious moment.
+            </p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+
+            </div>
+        </div>
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Our Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+        <div class="footer-col">
+            <h3>Our Products</h3>
+            <a href="product.html#cakes">Cakes</a>
+            <a href="product.html#pastries">Pastries</a>
+            <a href="product.html">Cookies</a>
+            <a href="product.html#bread">Breads</a>
+            <a href="product.html#pastries">Cupcakes</a>
+
+        </div>
+        <div class="footer-col">
+            <h3>Contact Us</h3>
+            <ul class="contact-info">
+                <li>
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Your Bakery Address</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>+91 9xxxxxxxxx</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-envelope-fill"></i>
+                    <span>hello@bakehaven.com</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-clock-fill"></i>
+                    <span>Mon - Sun: 9 AM - 9 PM</span>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>
+            © <span id="year"></span> BakeHaven.
+            All Rights Reserved.
+        </p>
+        <p>Fresh Bakes. Happy Moments.</p>
+    </div>
+</footer>
+    <script src="bakehaven.js"></script>
+</body>
+</html>

@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog | BakeHaven</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+
+                <div class="logo-text">
+
+                    <h2>BakeHaven</h2>
+
+                    <p>Fresh Bakes. Happy Moments.</p>
+
+                </div>
+
+            </a>
+
+            <ul class="nav-links" id="navbar">
+                <!-- HOME DROPDOWN -->
+
+<li class="home-dropdown">
+
+    <details class="home-options">
+
+        <summary>
+            Home
+            <i class="bi bi-chevron-down"
+                aria-hidden="true"></i>
+        </summary>
+
+        <ul class="home-submenu">
+
+            <li>
+                <a href="home.html">Home 1</a>
+            </li>
+
+            <li>
+                <a href="index.html">Home 2</a>
+            </li>
+
+        </ul>
+
+    </details>
+
+</li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="product.html">Products</a></li>
+
+                <li>
+                    <a href="blog.html" class="active"
+                        aria-current="page">Blog</a>
+                </li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="toggle-btn" id="themeToggle"
+                    aria-label="Toggle dark and light theme">
+
+                    <i class="bi bi-moon-fill"></i>
+
+                </button>
+
+                <button class="toggle-btn" id="rtlToggle"
+                    aria-label="Toggle layout direction">
+
+                    <i class="bi bi-arrow-left-right"></i>
+
+                </button>
+
+                <a href="order.html" class="nav-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false">
+
+                <i class="bi bi-list"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+       <!-- =========================
+     SECTION 1 - BLOG HERO
+========================== -->
+
+<section class="blog-hero">
+
+    <!-- Background Video -->
+
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="images/blog 1.mp4" type="video/mp4">
+    </video>
+
+    <!-- Background Overlay -->
+
+    <div class="hero-overlay"></div>
+
+    <!-- Hero Content -->
+
+    <div class="blog-hero-content">
+
+        <span class="section-label">
+            BAKE • LEARN • INSPIRE
+        </span>
+
+        <h1>
+            Stories Fresh <br>
+            From Our <span>Oven</span>
+        </h1>
+
+        <p>
+            Discover baking secrets, delicious recipes,
+            sweet stories and inspiration from the
+            wonderful world of BakeHaven.
+        </p>
+
+        <a href="#latest-blog" class="primary-btn">
+            Explore Our Blog
+            <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+        <!-- =================================
+             SECTION 2 - FEATURED STORY
+        ================================== -->
+
+        <section class="featured-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    EDITOR'S PICK
+                </span>
+
+                <h2>Featured Story</h2>
+
+                <p>
+                    A special story selected for every baking lover.
+                </p>
+
+            </div>
+
+
+            <div class="featured-blog">
+
+                <div class="featured-image">
+
+                    <img src="images/blog 2.jpg"
+                        onerror="this.onerror=null; this.src='images/product 6.jpg';"
+                        alt="Beautiful homemade cake"
+                        loading="lazy">
+
+                    <span class="featured-badge">
+                        Featured
+                    </span>
+
+                </div>
+
+
+                <div class="featured-content">
+
+                    <span class="blog-category">
+                        Baking Stories
+                    </span>
+
+                    <h3>
+                        The Secret Behind Perfect Homemade Cakes
+                    </h3>
+
+                    <p class="blog-meta">
+
+                        <i class="bi bi-calendar3"></i>
+
+                        December 5, 2026
+
+                        <span>|</span>
+
+                        <i class="bi bi-clock"></i>
+
+                        5 min read
+
+                    </p>
+
+                    <p>
+
+                        Discover the essential ingredients, simple techniques
+                        and little baking secrets that help you create
+                        soft, fluffy and delicious cakes right at home.
+
+                    </p>
+
+                    <a href="#baking-tips" class="read-more">
+
+                        Explore Baking Tips
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SECTION 3 - LATEST ARTICLES
+        ================================== -->
+
+        <section class="latest-section" id="latest-blog">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    FRESH FROM THE BLOG
+                </span>
+
+                <h2>Latest Articles</h2>
+
+                <p>
+
+                    Explore our latest recipes, baking ideas
+                    and delicious inspirations.
+
+                </p>
+
+            </div>
+
+
+            <div class="blog-grid">
+
+                <!-- Article 1 -->
+
+                <article class="blog-card">
+
+                    <div class="blog-card-image">
+
+                        <img src="images/blog 3.jpg"
+                            onerror="this.onerror=null; this.src='images/product 5.jpg';"
+                            alt="Chocolate cake baking"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="blog-card-content">
+
+                        <span class="blog-category">
+                            Recipes
+                        </span>
+
+                        <h3>
+                            Easy Chocolate Cake Recipe for Beginners
+                        </h3>
+
+                        <p class="blog-meta">
+
+                            <i class="bi bi-calendar3"></i>
+
+                            December 2, 2026
+
+                        </p>
+
+                        <p>
+
+                            Learn how to prepare a rich and moist
+                            chocolate cake using simple ingredients.
+
+                        </p>
+             <a href="chocolate-cake.html" class="read-more">
+                            Read Full Article
+             <i class="bi bi-arrow-right"></i>
+                 </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Article 2 -->
+
+                <article class="blog-card">
+
+                    <div class="blog-card-image">
+
+                        <img src="images/blog 4.jpg"
+                            onerror="this.onerror=null; this.src='images/Freshly baked bread.jpg';"
+                            alt="Fresh homemade bread"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="blog-card-content">
+
+                        <span class="blog-category">
+                            Baking Tips
+                        </span>
+
+                        <h3>
+                            How to Make Soft and Fluffy Bread
+                        </h3>
+
+                        <p class="blog-meta">
+
+                            <i class="bi bi-calendar3"></i>
+
+                            November 28, 2026
+
+                        </p>
+
+                        <p>
+
+                            Understand kneading, proofing and baking
+                            techniques for perfectly soft bread.
+
+                        </p>
+                        <a href="soft-bread.html" class="read-more">
+    Read Full Article
+    <i class="bi bi-arrow-right"></i>
+</a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Article 3 -->
+
+                <article class="blog-card">
+
+                    <div class="blog-card-image">
+
+                        <img src="images/blog 5.jpg"
+                            onerror="this.onerror=null; this.src='images/product 9.jpg'; this.alt='Bakery chocolate dessert';"
+                            alt="Fresh chocolate chip cookies"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="blog-card-content">
+
+                        <span class="blog-category">
+                            Sweet Ideas
+                        </span>
+
+                        <h3>
+                            Five Creative Ways to Decorate Cookies
+                        </h3>
+
+                        <p class="blog-meta">
+
+                            <i class="bi bi-calendar3"></i>
+
+                            November 24, 2026
+
+                        </p>
+
+                        <p>
+
+                            Turn simple cookies into beautiful treats
+                            using easy decorating techniques.
+
+                        </p>
+                        <a href="cookie-decoration.html" class="read-more">
+    Read Full Article
+    <i class="bi bi-arrow-right"></i>
+</a>
+
+ 
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SECTION 4 - BAKING TIPS
+        ================================== -->
+
+        <section class="baking-tips-section" id="baking-tips">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    BAKER'S CORNER
+                </span>
+
+                <h2>Tips for Better Baking</h2>
+
+                <p>
+
+                    Small tricks that make a big difference
+                    in your baking journey.
+
+                </p>
+
+            </div>
+
+
+            <div class="tips-grid">
+
+                <!-- Tip 1 -->
+
+                <div class="tip-card">
+
+                    <div class="tip-icon">
+
+                        <i class="bi bi-cup-hot"></i>
+
+                    </div>
+
+                    <h3>Measure Ingredients Properly</h3>
+
+                    <p>
+
+                        Accurate measurements help maintain the
+                        right texture and consistency in baked goods.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Tip 2 -->
+
+                <div class="tip-card">
+
+                    <div class="tip-icon">
+
+                        <i class="bi bi-thermometer-half"></i>
+
+                    </div>
+
+                    <h3>Preheat Your Oven</h3>
+
+                    <p>
+
+                        Always preheat your oven before baking
+                        for consistent temperature and results.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Tip 3 -->
+
+                <div class="tip-card">
+
+                    <div class="tip-icon">
+
+                        <i class="bi bi-stars"></i>
+
+                    </div>
+
+                    <h3>Use Fresh Ingredients</h3>
+
+                    <p>
+
+                        Fresh ingredients improve flavor,
+                        aroma and the overall quality of baking.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Tip 4 -->
+
+                <div class="tip-card">
+
+                    <div class="tip-icon">
+
+                        <i class="bi bi-hourglass-split"></i>
+
+                    </div>
+
+                    <h3>Be Patient</h3>
+
+                    <p>
+
+                        Allow dough and batter the appropriate
+                        resting time for the recipe you are following.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SECTION 5 - SEASONAL STORIES
+        ================================== -->
+
+        <section class="seasonal-section" id="seasonal-stories">
+
+            <div class="seasonal-content">
+
+                <div class="seasonal-image">
+                    <img src="images/blog 6.png"
+                            alt="Seasonal bakery desserts"
+                            loading="lazy">
+
+                </div>
+
+
+                <div class="seasonal-text">
+
+                    <span class="section-label">
+
+                        SWEET SEASONAL MOMENTS
+
+                    </span>
+
+                    <h2>
+
+                        Celebrate Every Moment with Something Sweet
+
+                    </h2>
+
+                    <p>
+
+                        From birthday cakes and festive cookies
+                        to delightful holiday desserts, discover
+                        sweet ideas that make every celebration
+                        extra special.
+
+                    </p>
+
+                    <a href="product.html" class="primary-btn">
+
+                        Discover Our Treats
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SECTION 6 - NEWSLETTER
+        ================================== -->
+
+        <section class="newsletter-section">
+
+            <div class="newsletter-content">
+
+                <div class="newsletter-icon">
+
+                    <i class="bi bi-envelope-heart"></i>
+
+                </div>
+
+                <span class="section-label">
+
+                    A LITTLE SWEETNESS IN YOUR INBOX
+
+                </span>
+
+                <h2>
+
+                    Stay Inspired with BakeHaven
+
+                </h2>
+
+                <p>
+
+                    Discover baking inspiration, delicious ideas
+                    and sweet stories from our bakery.
+
+                </p>
+
+                <form id="newsletterForm" class="newsletter-form">
+
+                    <input type="email"
+                        id="newsletterEmail"
+                        name="email"
+                        autocomplete="email"
+                        placeholder="Enter your email address"
+                        aria-label="Email address"
+                        required>
+
+                    <button type="submit">
+
+                        Subscribe
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+                <p id="newsletterMessage"
+                    role="status"
+                    aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+    <div class="footer-content">
+
+        <!-- FOOTER ABOUT -->
+
+        <div class="footer-about">
+
+            <a href="home.html" class="footer-logo">
+
+                <img src="images/BakeHaven Bakery Logo.png"
+                    alt="BakeHaven Logo">
+
+                <div class="footer-logo-text">
+                    <h2>BakeHaven</h2>
+                    <p class="tagline">Fresh Bakes. Happy Moments.</p>
+                </div>
+
+            </a>
+
+            <p class="footer-description">
+                Freshly baked happiness made with love,
+                quality ingredients and passion for every
+                delicious moment.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-col">
+
+            <h3>Quick Links</h3>
+
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="product.html">Our Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <!-- OUR PRODUCTS -->
+
+        <div class="footer-col">
+
+            <h3>Our Products</h3>
+
+            <a href="product.html#cakes">Cakes</a>
+            <a href="product.html#pastries">Pastries</a>
+            <a href="product.html">Cookies</a>
+            <a href="product.html#bread">Breads</a>
+            <a href="product.html#pastries">Cupcakes</a>
+
+        </div>
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="footer-col">
+
+            <h3>Contact Us</h3>
+
+            <ul class="contact-info">
+
+                <li>
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Your Bakery Address</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>+91 9xxxxxxxxx</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-envelope-fill"></i>
+                    <span>hello@bakehaven.com</span>
+                </li>
+
+                <li>
+                    <i class="bi bi-clock-fill"></i>
+                    <span>Mon - Sun: 9 AM - 9 PM</span>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="year"></span> BakeHaven.
+            All Rights Reserved.
+        </p>
+
+        <p>Fresh Bakes. Happy Moments.</p>
+
+    </div>
+
+</footer>
+
+
+    <script src="bakehaven.js"></script>
+
+</body>
+
+</html>

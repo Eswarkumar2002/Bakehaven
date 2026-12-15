@@ -1,0 +1,1124 @@
+.article-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.article-page main section {
+    width: 100%;
+    padding: 75px 5%;
+}
+
+.article-page .section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.article-page .section-heading h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.3;
+    margin: 12px 0 15px;
+    color: var(--text);
+}
+
+.article-page .section-heading p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   2. COMMON BUTTONS AND HOVER EFFECTS
+========================================= */
+
+.article-page .primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 14px 28px;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    border: 1px solid transparent;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: background 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.article-page .primary-btn:hover {
+    background: #754523;
+    color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(154, 98, 56, 0.30);
+}
+
+.article-page .primary-btn:active {
+    transform: scale(0.97);
+}
+
+.article-page .primary-btn i {
+    transition: transform 0.3s ease;
+}
+
+.article-page .primary-btn:hover i {
+    transform: translateX(5px);
+}
+
+.article-page .primary-btn:hover .bi-arrow-down {
+    transform: translateY(5px);
+}
+
+.article-page .primary-btn:hover .bi-arrow-left {
+    transform: translateX(-5px);
+}
+
+
+/* =========================================
+   3. SECTION 1 - ARTICLE HERO BANNER
+========================================= */
+
+.article-hero {
+    background: var(--hero-bg);
+}
+
+.article-hero-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: center;
+
+    gap: 50px;
+}
+
+
+/* ARTICLE CONTENT */
+
+.article-copy {
+    min-width: 0;
+
+    direction: ltr;
+    text-align: left;
+}
+
+
+/* BACK TO BLOG LINK */
+
+.article-back {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--accent, var(--primary));
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 22px;
+
+    transition: color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.article-back:hover {
+    color: #754523;
+    transform: translateX(-5px);
+    text-decoration: underline;
+}
+
+
+/* HERO HEADING */
+
+.article-copy h1 {
+    font-size: clamp(32px, 4.5vw, 58px);
+    font-weight: 700;
+
+    line-height: 1.18;
+
+    color: var(--text);
+
+    margin: 15px 0 20px;
+}
+
+.article-copy h1 span {
+    color: var(--accent, var(--primary));
+}
+
+
+/* HERO DESCRIPTION */
+
+.article-copy p {
+    color: var(--muted);
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 24px;
+}
+
+
+/* ARTICLE META INFORMATION */
+
+.article-copy .article-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    margin-bottom: 16px;
+}
+
+.article-meta i {
+    color: var(--accent, var(--primary));
+}
+
+
+/* HERO IMAGE */
+
+.article-photo {
+    width: 100%;
+    min-height: 400px;
+
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    background-color: var(--secondary);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    transition: transform 0.5s ease,
+                box-shadow 0.5s ease;
+}
+
+.article-photo:hover {
+    transform: scale(1.025);
+
+    box-shadow: 0 15px 35px rgba(70, 40, 20, 0.20);
+}
+
+
+/* =========================================
+   4. SECTION 2 - INGREDIENTS / ESSENTIALS
+========================================= */
+
+.article-essentials {
+    background: var(--white);
+}
+
+.ingredient-grid {
+    max-width: 950px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    list-style: none;
+}
+
+
+/* INGREDIENT CARD */
+
+.ingredient-grid li {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+
+    padding: 20px 24px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    color: var(--text);
+
+    font-size: 15px;
+
+    direction: ltr;
+    text-align: left;
+
+    transition: background 0.3s ease,
+                border-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.ingredient-grid li:hover {
+    background: var(--secondary);
+
+    border-color: var(--accent, var(--primary));
+
+    transform: translateY(-5px);
+
+    box-shadow: var(--shadow);
+}
+
+
+/* INGREDIENT ICON */
+
+.ingredient-grid li i {
+    color: var(--accent, var(--primary));
+
+    font-size: 21px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.ingredient-grid li:hover i {
+    transform: scale(1.2);
+}
+
+
+/* =========================================
+   5. SECTION 3 - STEP BY STEP PROCESS
+========================================= */
+
+.article-process {
+    background: var(--surface);
+}
+
+.article-steps {
+    max-width: 950px;
+    margin: auto;
+
+    display: grid;
+
+    gap: 22px;
+}
+
+
+/* PROCESS CARD */
+
+.article-step {
+    display: grid;
+    grid-template-columns: 60px minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 22px;
+
+    padding: 28px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.article-step:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--accent, var(--primary));
+
+    box-shadow: var(--shadow);
+}
+
+
+/* STEP NUMBER */
+
+.step-number {
+    display: grid;
+    place-items: center;
+
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    font-size: 22px;
+    font-weight: 700;
+
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+.article-step:hover .step-number {
+    background: #754523;
+
+    transform: scale(1.08);
+}
+
+
+/* STEP CONTENT */
+
+.article-step div {
+    direction: ltr;
+    text-align: left;
+}
+
+.article-step h3 {
+    color: var(--text);
+
+    font-size: 21px;
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+
+    transition: color 0.3s ease;
+}
+
+.article-step:hover h3 {
+    color: var(--accent, var(--primary));
+}
+
+.article-step p {
+    color: var(--muted);
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   6. SECTION 4 - COMMON MISTAKES
+========================================= */
+
+.article-mistakes {
+    background: var(--white);
+}
+
+.mistakes-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* MISTAKE CARD */
+
+.mistake-card {
+    min-width: 0;
+
+    padding: 32px 22px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    text-align: center;
+    direction: ltr;
+
+    box-shadow: var(--shadow);
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.mistake-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--accent, var(--primary));
+
+    box-shadow: 0 12px 30px rgba(154, 98, 56, 0.18);
+}
+
+
+/* MISTAKE ICON */
+
+.mistake-icon {
+    width: 68px;
+    height: 68px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--secondary);
+    color: var(--accent, var(--primary));
+
+    border-radius: 50%;
+
+    font-size: 28px;
+
+    transition: background 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.mistake-card:hover .mistake-icon {
+    background: var(--primary);
+    color: #FFFFFF;
+
+    transform: rotate(8deg) scale(1.08);
+}
+
+
+/* MISTAKE HEADING */
+
+.mistake-card h3 {
+    color: var(--text);
+
+    font-size: 19px;
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+    transition: color 0.3s ease;
+}
+
+.mistake-card:hover h3 {
+    color: var(--accent, var(--primary));
+}
+
+
+/* MISTAKE DESCRIPTION */
+
+.mistake-card p {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   7. SECTION 5 - EXPERT TIPS
+========================================= */
+
+.article-tips {
+    background: var(--hero-bg);
+}
+
+.article-tip-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* TIP CARD */
+
+.article-tip {
+    min-width: 0;
+
+    padding: 32px 25px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    text-align: center;
+    direction: ltr;
+
+    box-shadow: var(--shadow);
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.article-tip:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--accent, var(--primary));
+
+    box-shadow: 0 12px 30px rgba(154, 98, 56, 0.18);
+}
+
+
+/* TIP ICON */
+
+.article-tip i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    background: var(--secondary);
+    color: var(--accent, var(--primary));
+
+    border-radius: 50%;
+
+    font-size: 30px;
+
+    transition: background 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.article-tip:hover i {
+    background: var(--primary);
+    color: #FFFFFF;
+
+    transform: rotate(-8deg) scale(1.08);
+}
+
+
+/* TIP HEADING */
+
+.article-tip h3 {
+    color: var(--text);
+
+    font-size: 20px;
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+    transition: color 0.3s ease;
+}
+
+.article-tip:hover h3 {
+    color: var(--accent, var(--primary));
+}
+
+
+/* TIP DESCRIPTION */
+
+.article-tip p {
+    color: var(--muted);
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   8. ARTICLE ACTION BUTTONS
+========================================= */
+
+.article-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 40px;
+
+    text-align: center;
+    direction: ltr;
+}
+
+.article-actions .primary-btn {
+    min-width: 200px;
+
+    padding: 15px 30px;
+}
+
+
+/* =========================================
+   9. DARK MODE SUPPORT
+========================================= */
+
+body.dark-theme .article-back,
+body.dark-theme .article-copy h1 span,
+body.dark-theme .article-meta i,
+body.dark-theme .ingredient-grid li i,
+body.dark-theme .mistake-icon,
+body.dark-theme .article-tip i {
+    color: #E4B58D;
+}
+
+
+/* DARK MODE BUTTON HOVER */
+
+body.dark-theme .article-page .primary-btn:hover {
+    background: #FFF1D6;
+    color: #754523;
+}
+
+body.dark-theme .article-back:hover {
+    color: #FFF1D6;
+}
+
+
+/* DARK MODE CARD HOVER */
+
+body.dark-theme .ingredient-grid li:hover {
+    background: var(--secondary);
+    border-color: #E4B58D;
+}
+
+body.dark-theme .article-step:hover,
+body.dark-theme .mistake-card:hover,
+body.dark-theme .article-tip:hover {
+    border-color: #E4B58D;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.30);
+}
+
+
+/* DARK MODE HEADING HOVER */
+
+body.dark-theme .article-step:hover h3,
+body.dark-theme .mistake-card:hover h3,
+body.dark-theme .article-tip:hover h3 {
+    color: #E4B58D;
+}
+
+
+/* DARK MODE ICON HOVER */
+
+body.dark-theme .mistake-card:hover .mistake-icon,
+body.dark-theme .article-tip:hover i {
+    background: var(--primary);
+    color: #FFFFFF;
+}
+
+body.dark-theme .article-photo:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================
+   10. RTL / LTR SUPPORT
+========================================= */
+
+html[dir="rtl"] .article-hero-grid,
+html[dir="rtl"] .ingredient-grid,
+html[dir="rtl"] .article-step,
+html[dir="rtl"] .mistakes-grid,
+html[dir="rtl"] .article-tip-grid {
+    direction: rtl;
+}
+
+
+/* KEEP ENGLISH TEXT READABLE */
+
+html[dir="rtl"] .article-copy,
+html[dir="rtl"] .ingredient-grid li,
+html[dir="rtl"] .article-step div {
+    direction: ltr;
+    text-align: left;
+}
+
+
+/* CENTER ALIGNED CONTENT */
+
+html[dir="rtl"] .article-page .section-heading,
+html[dir="rtl"] .mistake-card,
+html[dir="rtl"] .article-tip,
+html[dir="rtl"] .article-actions {
+    direction: ltr;
+    text-align: center;
+}
+
+
+/* =========================================
+   11. RESPONSIVE - TABLET (1100px)
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .article-hero-grid {
+        gap: 30px;
+    }
+
+    .article-photo {
+        min-height: 340px;
+    }
+
+    .article-copy h1 {
+        font-size: clamp(32px, 4.5vw, 48px);
+    }
+
+    .mistakes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .article-tip-grid {
+        gap: 20px;
+    }
+
+    .article-tip {
+        padding: 28px 20px;
+    }
+
+}
+
+
+/* =========================================
+   12. RESPONSIVE - MOBILE (780px)
+========================================= */
+
+@media (max-width: 780px) {
+
+    .article-page main section {
+        padding: 55px 5%;
+    }
+
+    .article-page .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .article-page .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .article-page .section-heading p {
+        font-size: 15px;
+    }
+
+
+    /* HERO SECTION */
+
+    .article-hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .article-copy {
+        text-align: center;
+    }
+
+    html[dir="rtl"] .article-copy {
+        text-align: center;
+    }
+
+    .article-copy h1 {
+        font-size: 38px;
+    }
+
+    .article-copy p {
+        font-size: 15px;
+    }
+
+    .article-copy .article-meta {
+        justify-content: center;
+    }
+
+    .article-photo {
+        min-height: 320px;
+        border-radius: 18px;
+    }
+
+
+    /* INGREDIENTS SECTION */
+
+    .ingredient-grid {
+        gap: 15px;
+    }
+
+    .ingredient-grid li {
+        padding: 18px;
+    }
+
+
+    /* PROCESS SECTION */
+
+    .article-step {
+        padding: 22px;
+
+        grid-template-columns: 50px minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .step-number {
+        width: 50px;
+        height: 50px;
+
+        font-size: 18px;
+    }
+
+    .article-step h3 {
+        font-size: 19px;
+    }
+
+
+    /* MISTAKES SECTION */
+
+    .mistakes-grid {
+        gap: 20px;
+    }
+
+    .mistake-card {
+        padding: 28px 20px;
+    }
+
+
+    /* TIPS SECTION */
+
+    .article-tip-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .article-tip {
+        padding: 28px 22px;
+    }
+
+}
+
+
+/* =========================================
+   13. RESPONSIVE - SMALL MOBILE (480px)
+========================================= */
+
+@media (max-width: 480px) {
+
+    .article-page main section {
+        padding: 45px 5%;
+    }
+
+    .article-page .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .article-page .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .article-page .section-heading p {
+        font-size: 14px;
+    }
+
+
+    /* HERO SECTION */
+
+    .article-copy h1 {
+        font-size: 32px;
+        line-height: 1.25;
+    }
+
+    .article-copy p {
+        font-size: 14px;
+    }
+
+    .article-back {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .article-copy .article-meta {
+        font-size: 12px;
+    }
+
+    .article-photo {
+        min-height: 240px;
+        border-radius: 15px;
+    }
+
+
+    /* BUTTONS */
+
+    .article-page .primary-btn {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+
+
+    /* INGREDIENTS SECTION */
+
+    .ingredient-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 12px;
+    }
+
+    .ingredient-grid li {
+        padding: 16px;
+
+        font-size: 14px;
+    }
+
+    .ingredient-grid li i {
+        font-size: 19px;
+    }
+
+
+    /* PROCESS SECTION */
+
+    .article-steps {
+        gap: 15px;
+    }
+
+    .article-step {
+        grid-template-columns: 42px minmax(0, 1fr);
+
+        padding: 17px;
+
+        gap: 12px;
+
+        border-radius: 14px;
+    }
+
+    .step-number {
+        width: 42px;
+        height: 42px;
+
+        font-size: 16px;
+    }
+
+    .article-step h3 {
+        font-size: 18px;
+    }
+
+    .article-step p {
+        font-size: 14px;
+    }
+
+
+    /* MISTAKES SECTION */
+
+    .mistakes-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .mistake-card {
+        padding: 25px 20px;
+    }
+
+    .mistake-icon {
+        width: 58px;
+        height: 58px;
+
+        font-size: 24px;
+
+        margin-bottom: 16px;
+    }
+
+    .mistake-card h3 {
+        font-size: 18px;
+    }
+
+
+    /* TIPS SECTION */
+
+    .article-tip {
+        padding: 25px 20px;
+    }
+
+    .article-tip i {
+        width: 60px;
+        height: 60px;
+
+        font-size: 25px;
+
+        margin-bottom: 16px;
+    }
+
+    .article-tip h3 {
+        font-size: 18px;
+    }
+
+    .article-tip p {
+        font-size: 14px;
+    }
+
+
+    /* ARTICLE ACTIONS */
+
+    .article-actions {
+        margin-top: 28px;
+    }
+
+    .article-actions .primary-btn {
+        min-width: 0;
+        max-width: 100%;
+
+        padding: 13px 24px;
+    }
+
+}
+
+
+/* =========================================
+   14. KEYBOARD ACCESSIBILITY
+========================================= */
+
+.article-page .primary-btn:focus-visible,
+.article-back:focus-visible {
+    outline: 3px solid var(--accent, var(--primary));
+    outline-offset: 4px;
+}
+
+body.dark-theme .article-page .primary-btn:focus-visible,
+body.dark-theme .article-back:focus-visible {
+    outline-color: #E4B58D;
+}
+
+
+/* =========================================
+   15. REDUCED MOTION SUPPORT
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .article-page *,
+    .article-page *::before,
+    .article-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+    .article-page .primary-btn:hover,
+    .article-page .primary-btn:active,
+    .article-page .primary-btn:hover i,
+    .article-back:hover,
+    .article-photo:hover,
+    .ingredient-grid li:hover,
+    .ingredient-grid li:hover i,
+    .article-step:hover,
+    .article-step:hover .step-number,
+    .mistake-card:hover,
+    .mistake-card:hover .mistake-icon,
+    .article-tip:hover,
+    .article-tip:hover i {
+        transform: none !important;
+    }
+
+}
